@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --heist-red: #C8102E;
+  --onyx: #0A0A0A;
+  --vault-gold: #D4AF37;
+  --steel: #2D2D2D;
 }
 
 @theme inline {
